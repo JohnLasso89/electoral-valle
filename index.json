@@ -1,0 +1,217 @@
+[
+  {
+    "slug": "alcala",
+    "name": "Alcala",
+    "size_kb": 5.8
+  },
+  {
+    "slug": "andalucia",
+    "name": "Andalucia",
+    "size_kb": 7.4
+  },
+  {
+    "slug": "ansermanuevo",
+    "name": "Ansermanuevo",
+    "size_kb": 14.0
+  },
+  {
+    "slug": "argelia",
+    "name": "Argelia",
+    "size_kb": 8.7
+  },
+  {
+    "slug": "bolivar",
+    "name": "Bolivar",
+    "size_kb": 12.0
+  },
+  {
+    "slug": "buenaventura",
+    "name": "Buenaventura",
+    "size_kb": 116.4
+  },
+  {
+    "slug": "buga",
+    "name": "Buga",
+    "size_kb": 77.7
+  },
+  {
+    "slug": "bugalagrande",
+    "name": "Bugalagrande",
+    "size_kb": 16.3
+  },
+  {
+    "slug": "caicedonia",
+    "name": "Caicedonia",
+    "size_kb": 15.4
+  },
+  {
+    "slug": "cali",
+    "name": "Cali",
+    "size_kb": 280.7
+  },
+  {
+    "slug": "calima_darien",
+    "name": "Calima (Darien)",
+    "size_kb": 12.6
+  },
+  {
+    "slug": "calima_darien",
+    "name": "Calima Darien",
+    "size_kb": 6.1
+  },
+  {
+    "slug": "candelaria",
+    "name": "Candelaria",
+    "size_kb": 24.1
+  },
+  {
+    "slug": "cartago",
+    "name": "Cartago",
+    "size_kb": 44.9
+  },
+  {
+    "slug": "dagua",
+    "name": "Dagua",
+    "size_kb": 27.6
+  },
+  {
+    "slug": "el_aguila",
+    "name": "El Aguila",
+    "size_kb": 14.2
+  },
+  {
+    "slug": "el_cairo",
+    "name": "El Cairo",
+    "size_kb": 9.4
+  },
+  {
+    "slug": "el_cerrito",
+    "name": "El Cerrito",
+    "size_kb": 19.2
+  },
+  {
+    "slug": "el_dovio",
+    "name": "El Dovio",
+    "size_kb": 12.7
+  },
+  {
+    "slug": "florida",
+    "name": "Florida",
+    "size_kb": 51.6
+  },
+  {
+    "slug": "ginebra",
+    "name": "Ginebra",
+    "size_kb": 9.7
+  },
+  {
+    "slug": "guacari",
+    "name": "Guacari",
+    "size_kb": 11.4
+  },
+  {
+    "slug": "jamundi",
+    "name": "Jamundi",
+    "size_kb": 51.8
+  },
+  {
+    "slug": "la_cumbre",
+    "name": "La Cumbre",
+    "size_kb": 9.6
+  },
+  {
+    "slug": "la_union",
+    "name": "La Union",
+    "size_kb": 13.1
+  },
+  {
+    "slug": "la_victoria",
+    "name": "La Victoria",
+    "size_kb": 10.5
+  },
+  {
+    "slug": "obando",
+    "name": "Obando",
+    "size_kb": 9.0
+  },
+  {
+    "slug": "palmira",
+    "name": "Palmira",
+    "size_kb": 110.1
+  },
+  {
+    "slug": "pradera",
+    "name": "Pradera",
+    "size_kb": 30.4
+  },
+  {
+    "slug": "restrepo",
+    "name": "Restrepo",
+    "size_kb": 12.5
+  },
+  {
+    "slug": "riofrio",
+    "name": "Riofrio",
+    "size_kb": 10.9
+  },
+  {
+    "slug": "roldanillo",
+    "name": "Roldanillo",
+    "size_kb": 25.6
+  },
+  {
+    "slug": "san_pedro",
+    "name": "San Pedro",
+    "size_kb": 11.5
+  },
+  {
+    "slug": "sevilla",
+    "name": "Sevilla",
+    "size_kb": 29.3
+  },
+  {
+    "slug": "toro",
+    "name": "Toro",
+    "size_kb": 10.6
+  },
+  {
+    "slug": "trujillo",
+    "name": "Trujillo",
+    "size_kb": 18.6
+  },
+  {
+    "slug": "tulua",
+    "name": "Tulua",
+    "size_kb": 67.7
+  },
+  {
+    "slug": "ulloa",
+    "name": "Ulloa",
+    "size_kb": 5.2
+  },
+  {
+    "slug": "versalles",
+    "name": "Versalles",
+    "size_kb": 13.9
+  },
+  {
+    "slug": "vijes",
+    "name": "Vijes",
+    "size_kb": 9.0
+  },
+  {
+    "slug": "yotoco",
+    "name": "Yotoco",
+    "size_kb": 12.9
+  },
+  {
+    "slug": "yumbo",
+    "name": "Yumbo",
+    "size_kb": 37.9
+  },
+  {
+    "slug": "zarzal",
+    "name": "Zarzal",
+    "size_kb": 15.9
+  }
+]
